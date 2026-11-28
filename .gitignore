@@ -1,0 +1,12 @@
+# secrets — never commit keys or polli credentials
+.env
+.env.*
+*.pem
+credentials.json
+.pollinations/
+
+# tooling
+node_modules/
+.DS_Store
+.cache/
+coverage/

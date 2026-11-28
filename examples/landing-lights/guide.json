@@ -1,0 +1,27 @@
+{
+  "title": "Harbor's Last Light",
+  "subtitle": "A pocket field guide to an invented tide around a North Atlantic ferry slip",
+  "region": "A North Atlantic ferry slip (invented ecology)",
+  "season": "Late October, after the last crossing",
+  "style_bible": "Hand-colored 1890s naturalist's lithograph on cream laid paper, fine steel-point ink line, thin indigo and ochre watercolor washes, a single specimen centered with a faint harbor-piling vignette, museum lighting from the upper left, no letters, no labels, no caption, no watermark, no frame, no modern photo realism.",
+  "seed": 3907,
+  "voice": "onyx",
+  "narrator_script": "After the last ferry, a lumencrab answers the landing lights.",
+  "image_model": "black-forest-labs/flux.1-schnell",
+  "text_model": "openai/gpt-5-nano",
+  "audio_model": "openai/tts-1",
+  "cover": null,
+  "audio": null,
+  "species": [
+    {
+      "slug": "lumencrab",
+      "common_name": "Lumencrab",
+      "latin_name": "Crangon luminaris",
+      "visual_description": "Small, semi-translucent shrimp with a broad flattened carapace, its dorsal edge lined with blue-green photophores that emit a soft glow; legs and swimmerets are iridescent, and the tail fan bears a pearly sheen.",
+      "field_notes": "Active at night along pilings and around lighted slips; photophores flash briefly with water movement; feeds on zooplankton and detritus in the lamplit margin; tends to assemble in loose, slow-moving groups near bright lamps.",
+      "signs": "A blue glow flickers along its carapace margins in response to nearby motion.",
+      "habitat": "Tidal crevices and pilings within reach of harbor lamps, especially during flood and slack water.",
+      "plate": "plates/01-lumencrab.jpg"
+    }
+  ]
+}
