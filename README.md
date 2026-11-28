@@ -6,7 +6,7 @@ An [Agent Skill](https://agentskills.io) that has your coding agent write a **po
 
 Most creative skills make a comic, a storybook, a poster or a song. This one makes a *book you can hold*: one style bible, shared seeds, lettered plates, and a tour you can play offline.
 
-![A 16:9 showcase of two scientific plates from A Pocket Field Guide to the Landing Lights](screenshot.png)
+![A 16:9 showcase of the Harbor's Last Light booklet, with a Lumencrab scientific plate](screenshot.png)
 
 The plate and booklet above are a real run, saved in [`examples/landing-lights`](examples/landing-lights). Open [`examples/landing-lights/index.html`](examples/landing-lights/index.html) in a browser to read the plate and the epigraph.
 
