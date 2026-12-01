@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Pocket Field Guide — a Pollinations agent skill</title>
+  <meta name="description" content="An agent skill that writes a pocket field guide: consistent scientific plates, field notes, and a spoken naturalist tour, packed into an offline HTML booklet." />
+  <meta name="theme-color" content="#2a261f" />
+  <style>
+    :root { --paper:#f3ead6; --ink:#1c2430; --muted:#5c5346; --rule:#8b6f4e; --indigo:#2c3a5a; --bg:#2a261f; }
+    * { box-sizing: border-box; }
+    html,body { margin:0; background:var(--bg); color:var(--paper); font-family: "Iowan Old Style", Palatino, "Palatino Linotype", "Times New Roman", serif; line-height:1.55; }
+    a { color:#e8d3a4; }
+    .wrap { max-width:920px; margin:0 auto; padding:32px 20px 72px; }
+    .hero { background:var(--paper); color:var(--ink); border-radius:8px; padding:clamp(28px,5vw,56px); box-shadow:0 0 0 8px #3a342b; }
+    .kicker { letter-spacing:.22em; text-transform:uppercase; font-size:.7rem; color:var(--muted); margin:0 0 16px; font-family:system-ui,sans-serif; }
+    h1 { font-weight:600; font-size:clamp(2rem,5vw,3.1rem); letter-spacing:.01em; line-height:1.15; margin:0 0 12px; color:var(--indigo); }
+    .lede { font-style:italic; font-size:1.15rem; margin:0 0 22px; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; margin:24px 0 0; }
+    .btn { font:inherit; font-family:system-ui,sans-serif; font-weight:700; text-decoration:none; border-radius:10px; padding:12px 18px; min-height:44px; display:inline-flex; align-items:center; }
+    .btn.primary { background:var(--indigo); color:#f3ead6; }
+    .btn.ghost { background:transparent; color:var(--indigo); border:1px solid var(--rule); }
+    .preview { margin:28px 0 0; border:1px solid rgba(139,111,78,.35); overflow:hidden; background:#e8dcc0; }
+    .preview img { width:100%; height:auto; display:block; }
+    caption, .cap { font-family:system-ui,sans-serif; font-size:.8rem; color:var(--muted); padding:8px 10px 12px; display:block; }
+    h2 { font-size:1.25rem; color:var(--indigo); margin:1.4em 0 .4em; }
+    ol, ul { padding-left:1.2em; }
+    li { margin:.35em 0; }
+    code { background:#00000012; padding:1px 5px; border-radius:5px; font-size:.88em; }
+    .howto { margin-top:36px; color:#e8dcc0; }
+    .howto h2 { color:#f3ead6; }
+    .howto code { background:#0006; color:#f3ead6; }
+    footer { margin-top:40px; font-family:system-ui,sans-serif; font-size:.85rem; color:#b9ad95; text-align:center; }
+    footer img { vertical-align:middle; margin-bottom:8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <p class="kicker">Pollinations agent skill · quest #20020</p>
+      <h1>Pocket Field Guide</h1>
+      <p class="lede">Turn a place, a season, or an invented ecology into a small printed-looking field guide: consistent scientific plates, field notes, and a spoken naturalist tour, packed into an offline HTML booklet.</p>
+      <p>You can read a real sample booklet right now — no sign-in. When you are ready to make your own, the skill signs in with your local <code>polli</code> CLI so you spend your own Pollen. There is no key in this repository.</p>
+      <div class="actions">
+        <a class="btn primary" href="harbor/">Open the sample booklet</a>
+        <a class="btn ghost" href="https://github.com/danieljbinns/pocket-field-guide">View the skill on GitHub</a>
+      </div>
+      <figure class="preview">
+        <a href="harbor/"><img src="harbor/plates/01-lumencrab.jpg" alt="A sample scientific plate: the Lumencrab, from the Harbor's Last Light pocket edition" /></a>
+        <figcaption class="cap">Plate I · Lumencrab, from the sample pocket edition <cite>Harbor’s Last Light</cite>. Generated with <code>black-forest-labs/flux.1-schnell</code>.</figcaption>
+      </figure>
+      <h2>What the skill does</h2>
+      <ol>
+        <li>Signs in with <code>polli auth login</code> (device flow, no raw keys in chat).</li>
+        <li>Estimates cost, then writes a <code>guide.json</code> plan with a free text model.</li>
+        <li>Paints a consistent set of plates from one style bible and related seeds.</li>
+        <li>Speaks a short naturalist tour with <code>openai/tts-1</code>.</li>
+        <li>Packs everything into one offline HTML booklet. The packer refuses to write the page until every plate is a real image.</li>
+      </ol>
+    </section>
+    <section class="howto">
+      <h2>Make your own</h2>
+      <ol>
+        <li>Install the CLI: <code>npm i -g @pollinations/cli@latest</code></li>
+        <li>Copy the skill folder <code>skills/pocket-field-guide</code> into your agent’s skills directory.</li>
+        <li>Ask your agent for a field guide. It will show you a device-login link, estimate the cost, and open the booklet when it is packed.</li>
+        <li>Or run the helper yourself after <code>polli auth login</code>:<br />
+          <code>node skills/pocket-field-guide/scripts/generate.mjs --out ./my-guide --subject "a salt marsh after the last ferry" --plates 4</code>
+        </li>
+      </ol>
+      <p>A typical full guide (cover + four plates + a short tour) is about 0.011 pollen with the default models. The sample here is a one-plate pocket edition.</p>
+    </section>
+    <footer>
+      <a href="https://pollinations.ai/?ref=badge" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/pollinations/pollinations/main/packages/ui/src/brand/badge-made-with.svg" alt="Made with pollinations.ai" height="28" /></a>
+      <div>MIT · <a href="https://github.com/danieljbinns/pocket-field-guide">Source</a> · Built with pollinations.ai</div>
+    </footer>
+  </div>
+</body>
+</html>

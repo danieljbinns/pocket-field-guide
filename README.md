@@ -8,7 +8,7 @@ Most creative skills make a comic, a storybook, a poster or a song. This one mak
 
 ![A 16:9 showcase of the Harbor's Last Light booklet, with a Lumencrab scientific plate](screenshot.png)
 
-The plate and booklet above are a real run, saved in [`examples/landing-lights`](examples/landing-lights). Open [`examples/landing-lights/index.html`](examples/landing-lights/index.html) in a browser to read the plate and the epigraph.
+The plate and booklet above are a real run, saved in [`examples/landing-lights`](examples/landing-lights). **Read the sample booklet now, no sign-in:** [Harbor’s Last Light](https://danieljbinns.github.io/pocket-field-guide/harbor/). The skill landing page is [danieljbinns.github.io/pocket-field-guide](https://danieljbinns.github.io/pocket-field-guide/).
 
 ## What it makes
 

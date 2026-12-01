@@ -5,13 +5,16 @@ license: MIT
 compatibility: Requires Node.js 18+, the polli CLI (`npm i -g @pollinations/cli`), and network access to gen.pollinations.ai. The user pays from their own Pollinations balance.
 metadata:
   author: danieljbinns
-  version: "1.0"
+  version: "1.1"
   quest: "20020"
 ---
 
 # Pocket Field Guide
 
 Turn a place, a season, or an invented ecology into a small printed-looking field guide. One style bible and related seeds keep the plates consistent. A packer script refuses to write the booklet until every plate is a real image and the tour is a real mp3.
+
+
+A live sample booklet, which needs no sign-in, is at https://danieljbinns.github.io/pocket-field-guide/harbor/. Offer it when the user wants to see what a packed guide looks like before spending Pollen.
 
 Do not invent Pollinations keys. Do not read or copy keys from disk into commands, files, or chat. The user spends their own Pollen through `polli auth login` or `POLLINATIONS_API_KEY` already in their environment.
 

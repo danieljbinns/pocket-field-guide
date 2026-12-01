@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harbor&#39;s Last Light</title>
+  <style>
+    :root {
+      --paper: #f3ead6;
+      --paper-dark: #e8dcc0;
+      --ink: #1c2430;
+      --muted: #5c5346;
+      --rule: #8b6f4e;
+      --indigo: #2c3a5a;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: #2a261f; color: var(--ink); }
+    body {
+      font-family: "Iowan Old Style", Palatino, "Palatino Linotype", "Times New Roman", serif;
+      line-height: 1.55;
+    }
+    .book {
+      max-width: 920px;
+      margin: 0 auto;
+      background: var(--paper);
+      min-height: 100vh;
+      padding: 48px 56px 72px;
+      box-shadow: 0 0 0 8px #3a342b;
+    }
+    .masthead { text-align: center; border-bottom: 1px solid var(--rule); padding-bottom: 32px; margin-bottom: 36px; }
+    .running {
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      font-size: 0.7rem;
+      color: var(--muted);
+      margin: 0 0 20px;
+    }
+    h1 {
+      font-weight: 600;
+      font-size: clamp(2rem, 4vw, 3rem);
+      letter-spacing: 0.01em;
+      line-height: 1.15;
+      margin: 0 0 12px;
+      color: var(--indigo);
+    }
+    .subtitle { font-style: italic; margin: 0 0 10px; font-size: 1.15rem; }
+    .meta { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .cover { margin: 28px 0 0; }
+    .cover img, .plate figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+      background: var(--paper-dark);
+      border: 1px solid rgba(139, 111, 78, 0.35);
+    }
+    .tour {
+      margin: 0 0 48px;
+      padding: 20px 22px 8px;
+      border: 1px solid rgba(139, 111, 78, 0.4);
+      background: rgba(255,255,255,0.28);
+    }
+    .kicker {
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-size: 0.68rem;
+      color: var(--rule);
+      margin: 0 0 8px;
+    }
+    audio { width: 100%; margin: 8px 0 12px; }
+    blockquote {
+      margin: 0 0 16px;
+      padding: 0;
+      font-style: italic;
+      color: var(--muted);
+    }
+    .plate {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 32px;
+      align-items: start;
+      padding: 32px 0;
+      border-top: 1px solid var(--rule);
+    }
+    .plate-head h2 { margin: 0 0 4px; font-size: 1.7rem; color: var(--indigo); }
+    .latin { font-style: italic; margin: 0 0 16px; color: var(--muted); }
+    .notes p { margin: 0 0 12px; }
+    .notes span { letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.75rem; font-style: normal; color: var(--rule); }
+    footer.colophon {
+      border-top: 1px solid var(--rule);
+      margin-top: 24px;
+      padding-top: 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    footer.colophon a { color: var(--indigo); }
+    footer.colophon img { height: 28px; margin-top: 10px; }
+    @media (max-width: 720px) {
+      .book { padding: 28px 20px 48px; }
+      .plate { grid-template-columns: 1fr; }
+    }
+  
+    .sample-banner{background:#2c3a5a;color:#f3ead6;font-family:system-ui,sans-serif;font-size:0.85rem;text-align:center;padding:10px 16px;letter-spacing:0.01em}
+    .sample-banner a{color:#f3ead6}
+    @media (max-width:640px){ .book{padding:28px 20px 48px} .plate{grid-template-columns:1fr;gap:16px} }
+    
+  </style>
+</head>
+<body>
+
+  <div class="sample-banner">This is a sample pocket edition from the <a href="../">Pocket Field Guide</a> skill. No sign-in needed to read it.</div>
+
+  <main class="book">
+    <header class="masthead">
+      <p class="running">A pocket field guide</p>
+      <h1>Harbor&#39;s Last Light</h1>
+      <p class="subtitle">A pocket field guide to an invented tide around a North Atlantic ferry slip</p>
+      <p class="meta">A North Atlantic ferry slip (invented ecology) · Late October, after the last crossing</p>
+      
+    </header>
+    <section class="tour"><blockquote>After the last ferry, a lumencrab answers the landing lights.</blockquote></section>
+    
+<article class="plate" id="lumencrab">
+  <figure>
+    <img src="plates/01-lumencrab.jpg" alt="Lumencrab, a scientific plate of Crangon luminaris">
+  </figure>
+  <div class="side">
+    <header class="plate-head">
+      <p class="kicker">Plate I</p>
+      <h2>Lumencrab</h2>
+      <p class="latin">Crangon luminaris</p>
+    </header>
+    <div class="notes">
+      <p>Active at night along pilings and around lighted slips; photophores flash briefly with water movement; feeds on zooplankton and detritus in the lamplit margin; tends to assemble in loose, slow-moving groups near bright lamps.</p>
+      <p class="signs"><span>Signs.</span> A blue glow flickers along its carapace margins in response to nearby motion.</p>
+      <p class="habitat"><span>Habitat.</span> Tidal crevices and pilings within reach of harbor lamps, especially during flood and slack water.</p>
+    </div>
+  </div>
+</article>
+    <footer class="colophon">
+      <p>Generated with Pollinations · black-forest-labs/flux.1-schnell · openai/tts-1 · openai/gpt-5-nano.</p>
+      <p><a href="https://pollinations.ai/?ref=badge"><img src="https://raw.githubusercontent.com/pollinations/pollinations/main/packages/ui/src/brand/badge-made-with.svg" alt="Made with pollinations.ai"></a></p>
+    </footer>
+  </main>
+</body>
+</html>
